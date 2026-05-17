@@ -5,6 +5,15 @@
   "type": "module",
   "license": "MIT",
   "author": "Burak Petr <quadroboc@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gtnh48965/mfe-platform.git",
+    "directory": "tooling/mfe-platform"
+  },
+  "bugs": {
+    "url": "https://github.com/gtnh48965/mfe-platform/issues"
+  },
+  "homepage": "https://github.com/gtnh48965/mfe-platform/tree/main/tooling/mfe-platform#readme",
   "keywords": [
     "mfe",
     "micro-frontend",

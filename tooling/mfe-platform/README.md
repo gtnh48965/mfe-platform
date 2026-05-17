@@ -57,5 +57,3 @@ npm login
 npm pack --dry-run
 npm publish
 ```
-
-Перед первой публикацией обновите поле `repository.url` в `package.json` под ваш Git-репозиторий.

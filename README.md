@@ -1,5 +1,7 @@
 # Практический прототип микрофронтендов (mfe-practice)
 
+Исходники: [github.com/gtnh48965/mfe-platform](https://github.com/gtnh48965/mfe-platform).
+
 Прототип из оболочки (shell) и трёх удалённых модулей: каталог, корзина, оформление заказа. Сборка — Vite + React + TypeScript, интеграция — Module Federation (@originjs/vite-plugin-federation). В shell интегрирована трассировка OpenTelemetry (создание span по событиям, отображение traceId в UI).
 
 Структура: `shell/`, `catalog/`, `cart/`, `checkout/`, общий пакет `shared/`, CLI генератора в `tooling/mfe-platform/`.

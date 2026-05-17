@@ -4,6 +4,14 @@
   "author": "Burak Petr <quadroboc@gmail.com>",
   "version": "1.0.0",
   "description": "Локальный монорепозиторий (не публикуется в npm). Публикуемый пакет — mfe-platform-cli в tooling/mfe-platform.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gtnh48965/mfe-platform.git"
+  },
+  "bugs": {
+    "url": "https://github.com/gtnh48965/mfe-platform/issues"
+  },
+  "homepage": "https://github.com/gtnh48965/mfe-platform#readme",
   "files": [
     "README.md"
   ],
