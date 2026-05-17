@@ -1,0 +1,29 @@
+{
+  "name": "mfe-platform-cli",
+  "version": "1.0.0",
+  "description": "CLI для генерации воркспейса микрофронтендов (Vite, Module Federation, shared store, tracing)",
+  "type": "module",
+  "license": "MIT",
+  "author": "Burak Petr <quadroboc@gmail.com>",
+  "keywords": [
+    "mfe",
+    "micro-frontend",
+    "vite",
+    "module-federation",
+    "cli",
+    "scaffold"
+  ],
+  "bin": {
+    "mfe-platform": "index.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

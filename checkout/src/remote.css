@@ -1,0 +1,42 @@
+.remote-card {
+  border: 1px solid #e2e6f0;
+  border-radius: 10px;
+  padding: 1rem;
+  background: #fff;
+}
+
+.remote-card h3 {
+  margin: 0 0 0.5rem;
+}
+
+.remote-card p {
+  margin: 0 0 0.8rem;
+  color: #4f5d7a;
+}
+
+.remote-card form {
+  display: grid;
+  gap: 0.65rem;
+}
+
+.remote-card label {
+  display: grid;
+  gap: 0.2rem;
+  font-size: 0.92rem;
+}
+
+.remote-card input {
+  border: 1px solid #cfd7ea;
+  border-radius: 6px;
+  padding: 0.4rem 0.5rem;
+}
+
+.remote-card button {
+  justify-self: start;
+  border: none;
+  background: #2563eb;
+  color: #fff;
+  border-radius: 6px;
+  padding: 0.35rem 0.6rem;
+  cursor: pointer;
+}

@@ -1,0 +1,21 @@
+{
+  "name": "mfe-practice",
+  "private": true,
+  "author": "Burak Petr <quadroboc@gmail.com>",
+  "version": "1.0.0",
+  "description": "Локальный монорепозиторий (не публикуется в npm). Публикуемый пакет — mfe-platform-cli в tooling/mfe-platform.",
+  "files": [
+    "README.md"
+  ],
+  "scripts": {
+    "dev": "node ./scripts/dev-all.mjs",
+    "build": "npm --prefix shell run build && npm --prefix catalog run build && npm --prefix cart run build && npm --prefix checkout run build",
+    "test": "npm --prefix shell run test:run && npm --prefix catalog run test:run && npm --prefix cart run test:run && npm --prefix checkout run test:run",
+    "platform": "mfe-platform",
+    "prepublishOnly": "node -e \"console.error('\\nНе публикуйте корень монорепозитория. Только CLI:\\n  cd tooling/mfe-platform && npm publish\\n'); process.exit(1)\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "mfe-platform-cli": "file:./tooling/mfe-platform"
+  }
+}
